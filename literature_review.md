@@ -2,7 +2,7 @@
 
 ## 1. Introduction
 
-Autonomous Aerial Vehicles (AAVs), including Unmanned Aerial Vehicles (UAVs) and drones, have become increasingly prevalent in various applications such as surveillance, package delivery, search and rescue, and environmental monitoring. A critical challenge in autonomous aerial operations is ensuring safe flight paths while avoiding collisions with static and dynamic obstacles, as well as other aircraft. This literature review synthesizes current research on collision avoidance systems for AAVs, with particular focus on motion prediction models as a key enabling technology.
+Autonomous Aerial Vehicles (AAVs) have become increasingly used in various applications such as surveillance, package delivery, search and rescue, and environmental monitoring. A critical challenge in autonomous aerial operations is ensuring safe flight paths while avoiding collisions with static and dynamic obstacles, as well as other aircraft. This literature review analyzes current research on collision avoidance systems for AAVs, with particular focus on motion prediction models as a key enabling technology.
 
 **Research Motivation**: The integration of motion prediction with collision avoidance systems enables AAVs to proactively respond to threats rather than reactively, improving safety margins and operational efficiency.
 
@@ -28,7 +28,7 @@ AAVs operate in complex, dynamic environments requiring:
 The collision avoidance problem involves:
 - **Static Obstacles**: Buildings, terrain, infrastructure
 - **Dynamic Obstacles**: Other aircraft, birds, moving objects
-- **Temporal Constraints**: Real-time computation requirements
+- **Time Constraints**: Real-time computation requirements
 - **Safety Margins**: Buffer distances for safety
 
 **Reference Papers:**
